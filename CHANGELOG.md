@@ -2,6 +2,8 @@
 
 ## Unveröffentlicht
 
+## 0.4.1 – 2026-12-16
+
 ### Geändert
 
 - **README:** Hinweis aufs fehlende Icon im alten HACS-Dashboard entfernt (seit Home Assistant 2026.11 gibt es den Marketplace).
